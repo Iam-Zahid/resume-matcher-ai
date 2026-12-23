@@ -1,0 +1,3920 @@
+[
+    {
+        "candidate_id": "CAND-0001",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "Python",
+            "HTML",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Python, HTML, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0002",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Java",
+            "Git",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Git, Python."
+    },
+    {
+        "candidate_id": "CAND-0003",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL",
+            "Python",
+            "HTML",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Python, HTML, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0004",
+        "city": "Karachi",
+        "years_exp": 12,
+        "raw_skills": [
+            "FastAPI",
+            "HTML",
+            "Docker",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, HTML, Docker, Git."
+    },
+    {
+        "candidate_id": "CAND-0005",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "Git",
+            "Machine Learning",
+            "React",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Machine Learning, React, Java."
+    },
+    {
+        "candidate_id": "CAND-0006",
+        "city": "Islamabad",
+        "years_exp": 9,
+        "raw_skills": [
+            "JavaScript",
+            "Java",
+            "NodeJS",
+            "python ",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, Java, NodeJS, python , Node.js."
+    },
+    {
+        "candidate_id": "CAND-0007",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "FastAPI",
+            "HTML",
+            "Flutter",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in python , FastAPI, HTML, Flutter, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0008",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "AWS",
+            "NodeJS",
+            "Flutter",
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, NodeJS, Flutter, python , Python."
+    },
+    {
+        "candidate_id": "CAND-0009",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Java",
+            "SQL",
+            "Git",
+            "python ",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in Java, SQL, Git, python , NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0010",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": [
+            "Node.js",
+            "AWS",
+            "Flutter",
+            "JavaScript",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, AWS, Flutter, JavaScript, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0011",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "Node.js",
+            "SQL",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, SQL, Java."
+    },
+    {
+        "candidate_id": "CAND-0012",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "SQL",
+            "Machine Learning",
+            "Git",
+            "Docker",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Machine Learning, Git, Docker, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0013",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "Machine Learning",
+            "Docker",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Docker, React."
+    },
+    {
+        "candidate_id": "CAND-0014",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "NodeJS",
+            "Flutter",
+            "SQL",
+            "Django",
+            "FastAPI",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, NodeJS, Flutter, SQL, Django, FastAPI, Git."
+    },
+    {
+        "candidate_id": "CAND-0015",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "SQL",
+            "HTML",
+            "AWS",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, HTML, AWS, CSS."
+    },
+    {
+        "candidate_id": "CAND-0016",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "AWS",
+            "SQL",
+            "Java",
+            "HTML",
+            "Django",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in AWS, SQL, Java, HTML, Django, python ."
+    },
+    {
+        "candidate_id": "CAND-0017",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "Node.js",
+            "Git",
+            "CSS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Git, CSS, python ."
+    },
+    {
+        "candidate_id": "CAND-0018",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "FastAPI",
+            "HTML",
+            "Django",
+            "Git",
+            "Python",
+            "Machine Learning",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, HTML, Django, Git, Python, Machine Learning, python ."
+    },
+    {
+        "candidate_id": "CAND-0019",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "React",
+            "NodeJS",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, JavaScript, React, NodeJS, Java."
+    },
+    {
+        "candidate_id": "CAND-0020",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "Flutter",
+            "Node.js",
+            "HTML",
+            "python ",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Node.js, HTML, python , Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0021",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": [
+            "NodeJS",
+            "React",
+            "Node.js",
+            "Docker",
+            "Java",
+            "HTML",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, React, Node.js, Docker, Java, HTML, AWS."
+    },
+    {
+        "candidate_id": "CAND-0022",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Django",
+            "Python",
+            "python ",
+            "Node.js",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Django, Python, python , Node.js, Docker."
+    },
+    {
+        "candidate_id": "CAND-0023",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "SQL",
+            "Java",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Java, python ."
+    },
+    {
+        "candidate_id": "CAND-0024",
+        "city": "Quetta",
+        "years_exp": 9,
+        "raw_skills": [
+            "React",
+            "Flutter",
+            "Machine Learning",
+            "SQL",
+            "HTML",
+            "Java",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in React, Flutter, Machine Learning, SQL, HTML, Java, Django."
+    },
+    {
+        "candidate_id": "CAND-0025",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "NodeJS",
+            "Flutter",
+            "AWS",
+            "React",
+            "Django",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Flutter, AWS, React, Django, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0026",
+        "city": "Quetta",
+        "years_exp": 8,
+        "raw_skills": [
+            "FastAPI",
+            "JavaScript",
+            "Django",
+            "Flutter",
+            "python ",
+            "Node.js",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, JavaScript, Django, Flutter, python , Node.js, Python."
+    },
+    {
+        "candidate_id": "CAND-0027",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "SQL",
+            "Python",
+            "python ",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Python, python , AWS."
+    },
+    {
+        "candidate_id": "CAND-0028",
+        "city": "Quetta",
+        "years_exp": 3,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in python , Machine Learning, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0029",
+        "city": "Quetta",
+        "years_exp": 9,
+        "raw_skills": [
+            "Django",
+            "NodeJS",
+            "HTML",
+            "Java",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Django, NodeJS, HTML, Java, AWS."
+    },
+    {
+        "candidate_id": "CAND-0030",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "SQL",
+            "Django",
+            "Docker",
+            "NodeJS",
+            "JavaScript",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Django, Docker, NodeJS, JavaScript, python ."
+    },
+    {
+        "candidate_id": "CAND-0031",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "AWS",
+            "Git",
+            "NodeJS",
+            "SQL",
+            "Flutter",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Git, NodeJS, SQL, Flutter, Python."
+    },
+    {
+        "candidate_id": "CAND-0032",
+        "city": "Peshawar",
+        "years_exp": 2,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "Django",
+            "FastAPI",
+            "Git",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, JavaScript, Django, FastAPI, Git, HTML."
+    },
+    {
+        "candidate_id": "CAND-0033",
+        "city": "Quetta",
+        "years_exp": 1,
+        "raw_skills": [
+            "Node.js",
+            "HTML",
+            "SQL",
+            "JavaScript",
+            "python ",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, HTML, SQL, JavaScript, python , FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0034",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "Python",
+            "Java",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Python, Java, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0035",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "Django",
+            "Flutter",
+            "JavaScript",
+            "Git",
+            "NodeJS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Django, Flutter, JavaScript, Git, NodeJS, Python."
+    },
+    {
+        "candidate_id": "CAND-0036",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "Docker",
+            "HTML",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, HTML, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0037",
+        "city": "Quetta",
+        "years_exp": 11,
+        "raw_skills": [
+            "Django",
+            "React",
+            "JavaScript",
+            "Flutter",
+            "FastAPI",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Django, React, JavaScript, Flutter, FastAPI, Python."
+    },
+    {
+        "candidate_id": "CAND-0038",
+        "city": "Quetta",
+        "years_exp": 2,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "Python",
+            "FastAPI",
+            "CSS",
+            "SQL",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in python , Machine Learning, Python, FastAPI, CSS, SQL, HTML."
+    },
+    {
+        "candidate_id": "CAND-0039",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "Flutter",
+            "Java",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Java, Git."
+    },
+    {
+        "candidate_id": "CAND-0040",
+        "city": "Quetta",
+        "years_exp": 0,
+        "raw_skills": [
+            "Java",
+            "SQL",
+            "NodeJS",
+            "python ",
+            "CSS",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Java, SQL, NodeJS, python , CSS, JavaScript, Docker."
+    },
+    {
+        "candidate_id": "CAND-0041",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Java",
+            "Git",
+            "Machine Learning",
+            "CSS",
+            "Django",
+            "HTML",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Git, Machine Learning, CSS, Django, HTML, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0042",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "SQL",
+            "HTML",
+            "NodeJS",
+            "Java",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, HTML, NodeJS, Java, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0043",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "CSS",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Python, SQL, CSS, Git."
+    },
+    {
+        "candidate_id": "CAND-0044",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "NodeJS",
+            "HTML",
+            "Java",
+            "Node.js",
+            "python ",
+            "JavaScript",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, HTML, Java, Node.js, python , JavaScript, Git."
+    },
+    {
+        "candidate_id": "CAND-0045",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "CSS",
+            "Python",
+            "Machine Learning",
+            "Git",
+            "HTML",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Python, Machine Learning, Git, HTML, React."
+    },
+    {
+        "candidate_id": "CAND-0046",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "JavaScript",
+            "Flutter",
+            "AWS",
+            "HTML",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, Flutter, AWS, HTML, Java."
+    },
+    {
+        "candidate_id": "CAND-0047",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning",
+            "JavaScript",
+            "Django",
+            "Git",
+            "React",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Machine Learning, JavaScript, Django, Git, React, HTML."
+    },
+    {
+        "candidate_id": "CAND-0048",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "Java",
+            "Git",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Git, Django."
+    },
+    {
+        "candidate_id": "CAND-0049",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "Machine Learning",
+            "React",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, React, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0050",
+        "city": "Quetta",
+        "years_exp": 0,
+        "raw_skills": [
+            "Git",
+            "Python",
+            "python ",
+            "FastAPI",
+            "AWS",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Python, python , FastAPI, AWS, Java."
+    },
+    {
+        "candidate_id": "CAND-0051",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "React",
+            "Git",
+            "Java",
+            "Python",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in React, Git, Java, Python, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0052",
+        "city": "Lahore",
+        "years_exp": 10,
+        "raw_skills": [
+            "AWS",
+            "NodeJS",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, NodeJS, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0053",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "AWS",
+            "Git",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Git, CSS."
+    },
+    {
+        "candidate_id": "CAND-0054",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "Node.js",
+            "Git",
+            "Python",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Git, Python, Java."
+    },
+    {
+        "candidate_id": "CAND-0055",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "SQL",
+            "HTML",
+            "Java",
+            "Docker",
+            "AWS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in SQL, HTML, Java, Docker, AWS, python ."
+    },
+    {
+        "candidate_id": "CAND-0056",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "SQL",
+            "NodeJS",
+            "Git",
+            "Flutter",
+            "Node.js",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, NodeJS, Git, Flutter, Node.js, React."
+    },
+    {
+        "candidate_id": "CAND-0057",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "NodeJS",
+            "Docker",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Docker, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0058",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "AWS",
+            "Docker",
+            "Machine Learning",
+            "Git",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Docker, Machine Learning, Git, HTML."
+    },
+    {
+        "candidate_id": "CAND-0059",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "HTML",
+            "Node.js",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Node.js, CSS."
+    },
+    {
+        "candidate_id": "CAND-0060",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "Git",
+            "AWS",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Git, AWS, Django."
+    },
+    {
+        "candidate_id": "CAND-0061",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Flutter",
+            "JavaScript",
+            "NodeJS",
+            "CSS",
+            "Django",
+            "React",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, JavaScript, NodeJS, CSS, Django, React, Python."
+    },
+    {
+        "candidate_id": "CAND-0062",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "NodeJS",
+            "AWS",
+            "Flutter",
+            "python ",
+            "Machine Learning",
+            "Node.js",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, AWS, Flutter, python , Machine Learning, Node.js, CSS."
+    },
+    {
+        "candidate_id": "CAND-0063",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "CSS",
+            "Flutter",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Flutter, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0064",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "CSS",
+            "React",
+            "JavaScript",
+            "NodeJS",
+            "Machine Learning",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, React, JavaScript, NodeJS, Machine Learning, Git."
+    },
+    {
+        "candidate_id": "CAND-0065",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "CSS",
+            "Docker",
+            "HTML",
+            "Git",
+            "Python",
+            "React",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Docker, HTML, Git, Python, React, AWS."
+    },
+    {
+        "candidate_id": "CAND-0066",
+        "city": "Peshawar",
+        "years_exp": 12,
+        "raw_skills": [
+            "Machine Learning",
+            "FastAPI",
+            "SQL",
+            "Django",
+            "Flutter",
+            "JavaScript",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, FastAPI, SQL, Django, Flutter, JavaScript, HTML."
+    },
+    {
+        "candidate_id": "CAND-0067",
+        "city": "Quetta",
+        "years_exp": 5,
+        "raw_skills": [
+            "Java",
+            "CSS",
+            "HTML",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Java, CSS, HTML, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0068",
+        "city": "Lahore",
+        "years_exp": 2,
+        "raw_skills": [
+            "SQL",
+            "CSS",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, CSS, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0069",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "python ",
+            "SQL",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in python , SQL, Django."
+    },
+    {
+        "candidate_id": "CAND-0070",
+        "city": "Quetta",
+        "years_exp": 3,
+        "raw_skills": [
+            "FastAPI",
+            "Git",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Git, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0071",
+        "city": "Karachi",
+        "years_exp": 12,
+        "raw_skills": [
+            "Django",
+            "Docker",
+            "JavaScript",
+            "Java",
+            "Machine Learning",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Django, Docker, JavaScript, Java, Machine Learning, AWS."
+    },
+    {
+        "candidate_id": "CAND-0072",
+        "city": "Quetta",
+        "years_exp": 7,
+        "raw_skills": [
+            "Git",
+            "SQL",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Git, SQL, Java."
+    },
+    {
+        "candidate_id": "CAND-0073",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "SQL",
+            "JavaScript",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, JavaScript, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0074",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "Flutter",
+            "Machine Learning",
+            "Docker",
+            "SQL",
+            "CSS",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Machine Learning, Docker, SQL, CSS, AWS."
+    },
+    {
+        "candidate_id": "CAND-0075",
+        "city": "Lahore",
+        "years_exp": 10,
+        "raw_skills": [
+            "FastAPI",
+            "Node.js",
+            "AWS",
+            "Git",
+            "SQL",
+            "Docker",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Node.js, AWS, Git, SQL, Docker, React."
+    },
+    {
+        "candidate_id": "CAND-0076",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Flutter",
+            "Django",
+            "Machine Learning",
+            "JavaScript",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Django, Machine Learning, JavaScript, React."
+    },
+    {
+        "candidate_id": "CAND-0077",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "SQL",
+            "HTML",
+            "Node.js",
+            "FastAPI",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, HTML, Node.js, FastAPI, Django."
+    },
+    {
+        "candidate_id": "CAND-0078",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "SQL",
+            "Docker",
+            "AWS",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Docker, AWS, Java."
+    },
+    {
+        "candidate_id": "CAND-0079",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "Git",
+            "Machine Learning",
+            "HTML",
+            "SQL",
+            "NodeJS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Machine Learning, HTML, SQL, NodeJS, Python."
+    },
+    {
+        "candidate_id": "CAND-0080",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "Python",
+            "Docker",
+            "SQL",
+            "Flutter",
+            "Node.js",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Python, Docker, SQL, Flutter, Node.js, React."
+    },
+    {
+        "candidate_id": "CAND-0081",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "SQL",
+            "Django",
+            "JavaScript",
+            "React",
+            "NodeJS",
+            "Flutter",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Django, JavaScript, React, NodeJS, Flutter, Python."
+    },
+    {
+        "candidate_id": "CAND-0082",
+        "city": "Karachi",
+        "years_exp": 6,
+        "raw_skills": [
+            "Node.js",
+            "FastAPI",
+            "Django",
+            "Java",
+            "CSS",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, FastAPI, Django, Java, CSS, HTML."
+    },
+    {
+        "candidate_id": "CAND-0083",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Python",
+            "Java",
+            "Machine Learning",
+            "NodeJS",
+            "Django",
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Python, Java, Machine Learning, NodeJS, Django, SQL, Docker."
+    },
+    {
+        "candidate_id": "CAND-0084",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "Machine Learning",
+            "NodeJS",
+            "SQL",
+            "Node.js",
+            "Git",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, NodeJS, SQL, Node.js, Git, Django."
+    },
+    {
+        "candidate_id": "CAND-0085",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "HTML",
+            "Java",
+            "SQL",
+            "Python",
+            "AWS",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Java, SQL, Python, AWS, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0086",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Java",
+            "python ",
+            "Docker",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Java, python , Docker, Python."
+    },
+    {
+        "candidate_id": "CAND-0087",
+        "city": "Peshawar",
+        "years_exp": 10,
+        "raw_skills": [
+            "React",
+            "SQL",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in React, SQL, Java."
+    },
+    {
+        "candidate_id": "CAND-0088",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "NodeJS",
+            "FastAPI",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, FastAPI, AWS."
+    },
+    {
+        "candidate_id": "CAND-0089",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "Node.js",
+            "JavaScript",
+            "Docker",
+            "Git",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, JavaScript, Docker, Git, Java."
+    },
+    {
+        "candidate_id": "CAND-0090",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": [
+            "Python",
+            "CSS",
+            "Django",
+            "Machine Learning",
+            "NodeJS",
+            "Docker",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Python, CSS, Django, Machine Learning, NodeJS, Docker, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0091",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "JavaScript",
+            "CSS",
+            "Git",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, CSS, Git, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0092",
+        "city": "Peshawar",
+        "years_exp": 10,
+        "raw_skills": [
+            "python ",
+            "AWS",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in python , AWS, HTML."
+    },
+    {
+        "candidate_id": "CAND-0093",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Java",
+            "Machine Learning",
+            "Python",
+            "Git",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Machine Learning, Python, Git, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0094",
+        "city": "Quetta",
+        "years_exp": 10,
+        "raw_skills": [
+            "AWS",
+            "FastAPI",
+            "Flutter",
+            "Java",
+            "NodeJS",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, FastAPI, Flutter, Java, NodeJS, Git."
+    },
+    {
+        "candidate_id": "CAND-0095",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "Django",
+            "FastAPI",
+            "NodeJS",
+            "Git",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Django, FastAPI, NodeJS, Git, AWS."
+    },
+    {
+        "candidate_id": "CAND-0096",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "SQL",
+            "Java",
+            "React",
+            "Flutter",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Java, React, Flutter, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0097",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "Docker",
+            "Machine Learning",
+            "Python",
+            "SQL",
+            "Node.js",
+            "Java",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, Machine Learning, Python, SQL, Node.js, Java, Git."
+    },
+    {
+        "candidate_id": "CAND-0098",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "HTML",
+            "FastAPI",
+            "CSS",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, HTML, FastAPI, CSS, AWS."
+    },
+    {
+        "candidate_id": "CAND-0099",
+        "city": "Lahore",
+        "years_exp": 11,
+        "raw_skills": [
+            "Flutter",
+            "NodeJS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, NodeJS, python ."
+    },
+    {
+        "candidate_id": "CAND-0100",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "Django",
+            "SQL",
+            "AWS",
+            "Flutter",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Django, SQL, AWS, Flutter, Machine Learning, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0101",
+        "city": "Peshawar",
+        "years_exp": 11,
+        "raw_skills": [
+            "Java",
+            "CSS",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Java, CSS, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0102",
+        "city": "Quetta",
+        "years_exp": 5,
+        "raw_skills": [
+            "CSS",
+            "AWS",
+            "SQL",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, AWS, SQL, HTML."
+    },
+    {
+        "candidate_id": "CAND-0103",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Machine Learning",
+            "AWS",
+            "Django",
+            "SQL",
+            "React",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, AWS, Django, SQL, React, Docker."
+    },
+    {
+        "candidate_id": "CAND-0104",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Machine Learning, python ."
+    },
+    {
+        "candidate_id": "CAND-0105",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": [
+            "NodeJS",
+            "Flutter",
+            "AWS",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Flutter, AWS, SQL."
+    },
+    {
+        "candidate_id": "CAND-0106",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "Flutter",
+            "CSS",
+            "python ",
+            "Git",
+            "JavaScript",
+            "React",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, CSS, python , Git, JavaScript, React, Docker."
+    },
+    {
+        "candidate_id": "CAND-0107",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "Python",
+            "React",
+            "Django",
+            "Flutter",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Python, React, Django, Flutter, Git."
+    },
+    {
+        "candidate_id": "CAND-0108",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "Django",
+            "JavaScript",
+            "Git",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Django, JavaScript, Git, Python."
+    },
+    {
+        "candidate_id": "CAND-0109",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Django",
+            "FastAPI",
+            "Node.js",
+            "Java",
+            "Python",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Django, FastAPI, Node.js, Java, Python, React."
+    },
+    {
+        "candidate_id": "CAND-0110",
+        "city": "Quetta",
+        "years_exp": 10,
+        "raw_skills": [
+            "Docker",
+            "Django",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Docker, Django, python ."
+    },
+    {
+        "candidate_id": "CAND-0111",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "React",
+            "Flutter",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in React, Flutter, Docker."
+    },
+    {
+        "candidate_id": "CAND-0112",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "SQL",
+            "JavaScript",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, JavaScript, HTML."
+    },
+    {
+        "candidate_id": "CAND-0113",
+        "city": "Islamabad",
+        "years_exp": 9,
+        "raw_skills": [
+            "SQL",
+            "Docker",
+            "Flutter",
+            "FastAPI",
+            "React",
+            "CSS",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Docker, Flutter, FastAPI, React, CSS, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0114",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "python ",
+            "JavaScript",
+            "Docker",
+            "Django",
+            "Machine Learning",
+            "Git",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in python , JavaScript, Docker, Django, Machine Learning, Git, React."
+    },
+    {
+        "candidate_id": "CAND-0115",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "Node.js",
+            "Java",
+            "Django",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Java, Django, Python."
+    },
+    {
+        "candidate_id": "CAND-0116",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Django",
+            "CSS",
+            "Python",
+            "JavaScript",
+            "React",
+            "AWS",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Django, CSS, Python, JavaScript, React, AWS, Docker."
+    },
+    {
+        "candidate_id": "CAND-0117",
+        "city": "Quetta",
+        "years_exp": 3,
+        "raw_skills": [
+            "HTML",
+            "NodeJS",
+            "Django",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in HTML, NodeJS, Django, python ."
+    },
+    {
+        "candidate_id": "CAND-0118",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "HTML",
+            "React",
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, React, python , Python."
+    },
+    {
+        "candidate_id": "CAND-0119",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": [
+            "CSS",
+            "FastAPI",
+            "python ",
+            "SQL",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, FastAPI, python , SQL, AWS."
+    },
+    {
+        "candidate_id": "CAND-0120",
+        "city": "Peshawar",
+        "years_exp": 11,
+        "raw_skills": [
+            "HTML",
+            "Django",
+            "SQL",
+            "python ",
+            "CSS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Django, SQL, python , CSS, Python."
+    },
+    {
+        "candidate_id": "CAND-0121",
+        "city": "Quetta",
+        "years_exp": 9,
+        "raw_skills": [
+            "HTML",
+            "Python",
+            "python ",
+            "JavaScript",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Python, python , JavaScript, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0122",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "HTML",
+            "python ",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, python , Docker."
+    },
+    {
+        "candidate_id": "CAND-0123",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "FastAPI",
+            "HTML",
+            "Java",
+            "CSS",
+            "NodeJS",
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, HTML, Java, CSS, NodeJS, Machine Learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-0124",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "Git",
+            "Machine Learning",
+            "Node.js",
+            "Django",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Git, Machine Learning, Node.js, Django, python ."
+    },
+    {
+        "candidate_id": "CAND-0125",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Django",
+            "CSS",
+            "Machine Learning",
+            "NodeJS",
+            "Docker",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Django, CSS, Machine Learning, NodeJS, Docker, HTML."
+    },
+    {
+        "candidate_id": "CAND-0126",
+        "city": "Karachi",
+        "years_exp": 12,
+        "raw_skills": [
+            "Machine Learning",
+            "HTML",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, HTML, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0127",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Flutter",
+            "Python",
+            "Machine Learning",
+            "Git",
+            "HTML",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Python, Machine Learning, Git, HTML, SQL."
+    },
+    {
+        "candidate_id": "CAND-0128",
+        "city": "Peshawar",
+        "years_exp": 10,
+        "raw_skills": [
+            "Flutter",
+            "AWS",
+            "CSS",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, AWS, CSS, Docker."
+    },
+    {
+        "candidate_id": "CAND-0129",
+        "city": "Peshawar",
+        "years_exp": 11,
+        "raw_skills": [
+            "python ",
+            "NodeJS",
+            "React",
+            "HTML",
+            "Java",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in python , NodeJS, React, HTML, Java, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0130",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "JavaScript",
+            "Python",
+            "Machine Learning",
+            "CSS",
+            "Docker",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, Python, Machine Learning, CSS, Docker, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0131",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "Python",
+            "Git",
+            "python ",
+            "JavaScript",
+            "FastAPI",
+            "SQL",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Python, Git, python , JavaScript, FastAPI, SQL, Docker."
+    },
+    {
+        "candidate_id": "CAND-0132",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "Flutter",
+            "HTML",
+            "NodeJS",
+            "Git",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, HTML, NodeJS, Git, SQL."
+    },
+    {
+        "candidate_id": "CAND-0133",
+        "city": "Lahore",
+        "years_exp": 1,
+        "raw_skills": [
+            "React",
+            "Docker",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in React, Docker, JavaScript, CSS, HTML, AWS."
+    },
+    {
+        "candidate_id": "CAND-0134",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "Git",
+            "Machine Learning",
+            "FastAPI",
+            "Docker",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Machine Learning, FastAPI, Docker, HTML."
+    },
+    {
+        "candidate_id": "CAND-0135",
+        "city": "Quetta",
+        "years_exp": 7,
+        "raw_skills": [
+            "CSS",
+            "Django",
+            "Git",
+            "Java",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Django, Git, Java, SQL."
+    },
+    {
+        "candidate_id": "CAND-0136",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "Machine Learning",
+            "Docker",
+            "SQL",
+            "Node.js",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Docker, SQL, Node.js, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0137",
+        "city": "Peshawar",
+        "years_exp": 6,
+        "raw_skills": [
+            "SQL",
+            "Git",
+            "Python",
+            "Node.js",
+            "AWS",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, Git, Python, Node.js, AWS, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0138",
+        "city": "Quetta",
+        "years_exp": 5,
+        "raw_skills": [
+            "Django",
+            "python ",
+            "Java",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Django, python , Java, HTML."
+    },
+    {
+        "candidate_id": "CAND-0139",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "FastAPI",
+            "JavaScript",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, JavaScript, HTML."
+    },
+    {
+        "candidate_id": "CAND-0140",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "Git",
+            "React",
+            "python ",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Git, React, python , SQL."
+    },
+    {
+        "candidate_id": "CAND-0141",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "Docker",
+            "Java",
+            "Git",
+            "Node.js",
+            "Machine Learning",
+            "HTML",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, Java, Git, Node.js, Machine Learning, HTML, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0142",
+        "city": "Lahore",
+        "years_exp": 11,
+        "raw_skills": [
+            "python ",
+            "Java",
+            "JavaScript",
+            "Machine Learning",
+            "Git",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in python , Java, JavaScript, Machine Learning, Git, React."
+    },
+    {
+        "candidate_id": "CAND-0143",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Git",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Git, JavaScript, Docker."
+    },
+    {
+        "candidate_id": "CAND-0144",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "CSS",
+            "Python",
+            "Django",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Python, Django, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0145",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "AWS",
+            "Git",
+            "Java",
+            "JavaScript",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Git, Java, JavaScript, HTML."
+    },
+    {
+        "candidate_id": "CAND-0146",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "Node.js",
+            "Flutter",
+            "python ",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Flutter, python , CSS."
+    },
+    {
+        "candidate_id": "CAND-0147",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "Django",
+            "React",
+            "JavaScript",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Django, React, JavaScript, SQL."
+    },
+    {
+        "candidate_id": "CAND-0148",
+        "city": "Quetta",
+        "years_exp": 2,
+        "raw_skills": [
+            "Python",
+            "FastAPI",
+            "Django",
+            "React",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Python, FastAPI, Django, React, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0149",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "FastAPI",
+            "AWS",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, AWS, CSS."
+    },
+    {
+        "candidate_id": "CAND-0150",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "HTML",
+            "FastAPI",
+            "Git",
+            "React",
+            "JavaScript",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, FastAPI, Git, React, JavaScript, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0151",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "Docker",
+            "AWS",
+            "CSS",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, AWS, CSS, React."
+    },
+    {
+        "candidate_id": "CAND-0152",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": [
+            "HTML",
+            "Python",
+            "CSS",
+            "Git",
+            "Machine Learning",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Python, CSS, Git, Machine Learning, AWS."
+    },
+    {
+        "candidate_id": "CAND-0153",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "CSS",
+            "SQL",
+            "Flutter",
+            "Docker",
+            "Node.js",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, SQL, Flutter, Docker, Node.js, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0154",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "React",
+            "JavaScript",
+            "FastAPI",
+            "Machine Learning",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in React, JavaScript, FastAPI, Machine Learning, Git."
+    },
+    {
+        "candidate_id": "CAND-0155",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": [
+            "python ",
+            "AWS",
+            "Django",
+            "Java",
+            "Flutter",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in python , AWS, Django, Java, Flutter, React."
+    },
+    {
+        "candidate_id": "CAND-0156",
+        "city": "Quetta",
+        "years_exp": 8,
+        "raw_skills": [
+            "Node.js",
+            "NodeJS",
+            "Java",
+            "Docker",
+            "HTML",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, NodeJS, Java, Docker, HTML, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0157",
+        "city": "Islamabad",
+        "years_exp": 11,
+        "raw_skills": [
+            "Node.js",
+            "HTML",
+            "FastAPI",
+            "Git",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, HTML, FastAPI, Git, SQL."
+    },
+    {
+        "candidate_id": "CAND-0158",
+        "city": "Lahore",
+        "years_exp": 10,
+        "raw_skills": [
+            "JavaScript",
+            "FastAPI",
+            "python ",
+            "Java",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, FastAPI, python , Java, Docker."
+    },
+    {
+        "candidate_id": "CAND-0159",
+        "city": "Quetta",
+        "years_exp": 1,
+        "raw_skills": [
+            "AWS",
+            "Java",
+            "Docker",
+            "NodeJS",
+            "Python",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Java, Docker, NodeJS, Python, React."
+    },
+    {
+        "candidate_id": "CAND-0160",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "AWS",
+            "HTML",
+            "CSS",
+            "NodeJS",
+            "Machine Learning",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, HTML, CSS, NodeJS, Machine Learning, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0161",
+        "city": "Islamabad",
+        "years_exp": 9,
+        "raw_skills": [
+            "Django",
+            "Python",
+            "CSS",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Django, Python, CSS, HTML."
+    },
+    {
+        "candidate_id": "CAND-0162",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "Java",
+            "FastAPI",
+            "Django",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Java, FastAPI, Django, AWS."
+    },
+    {
+        "candidate_id": "CAND-0163",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "JavaScript",
+            "React",
+            "Python",
+            "FastAPI",
+            "Django",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, React, Python, FastAPI, Django, SQL."
+    },
+    {
+        "candidate_id": "CAND-0164",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "React",
+            "Docker",
+            "SQL",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in React, Docker, SQL, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0165",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "React",
+            "Git",
+            "Machine Learning",
+            "python ",
+            "SQL",
+            "CSS",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in React, Git, Machine Learning, python , SQL, CSS, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0166",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "NodeJS",
+            "FastAPI",
+            "SQL",
+            "JavaScript",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, FastAPI, SQL, JavaScript, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0167",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "AWS",
+            "python ",
+            "NodeJS",
+            "React",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, python , NodeJS, React, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0168",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "Python",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Python, Django."
+    },
+    {
+        "candidate_id": "CAND-0169",
+        "city": "Quetta",
+        "years_exp": 3,
+        "raw_skills": [
+            "NodeJS",
+            "Java",
+            "Git",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Java, Git, Docker."
+    },
+    {
+        "candidate_id": "CAND-0170",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "NodeJS",
+            "SQL",
+            "Node.js",
+            "Docker",
+            "Java",
+            "CSS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, SQL, Node.js, Docker, Java, CSS, Python."
+    },
+    {
+        "candidate_id": "CAND-0171",
+        "city": "Karachi",
+        "years_exp": 2,
+        "raw_skills": [
+            "HTML",
+            "Node.js",
+            "python ",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Node.js, python , Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0172",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "AWS",
+            "SQL",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, SQL, CSS."
+    },
+    {
+        "candidate_id": "CAND-0173",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "HTML",
+            "python ",
+            "Java",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, python , Java, AWS."
+    },
+    {
+        "candidate_id": "CAND-0174",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Java",
+            "Django",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Django, SQL."
+    },
+    {
+        "candidate_id": "CAND-0175",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "JavaScript",
+            "FastAPI",
+            "HTML",
+            "Flutter",
+            "CSS",
+            "Python",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, FastAPI, HTML, Flutter, CSS, Python, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0176",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "Python",
+            "python ",
+            "SQL",
+            "Git",
+            "NodeJS",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Python, python , SQL, Git, NodeJS, Docker."
+    },
+    {
+        "candidate_id": "CAND-0177",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "Java",
+            "Flutter",
+            "Node.js",
+            "CSS",
+            "Django",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Java, Flutter, Node.js, CSS, Django, python ."
+    },
+    {
+        "candidate_id": "CAND-0178",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning",
+            "Docker",
+            "CSS",
+            "HTML",
+            "React",
+            "SQL",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Docker, CSS, HTML, React, SQL, Git."
+    },
+    {
+        "candidate_id": "CAND-0179",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "JavaScript",
+            "NodeJS",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, NodeJS, Django."
+    },
+    {
+        "candidate_id": "CAND-0180",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning",
+            "FastAPI",
+            "NodeJS",
+            "Django",
+            "AWS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, FastAPI, NodeJS, Django, AWS, python ."
+    },
+    {
+        "candidate_id": "CAND-0181",
+        "city": "Karachi",
+        "years_exp": 1,
+        "raw_skills": [
+            "HTML",
+            "AWS",
+            "Java",
+            "Machine Learning",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, AWS, Java, Machine Learning, SQL."
+    },
+    {
+        "candidate_id": "CAND-0182",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "Java",
+            "Git",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Java, Git, python ."
+    },
+    {
+        "candidate_id": "CAND-0183",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "Django",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in python , Machine Learning, Django, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0184",
+        "city": "Quetta",
+        "years_exp": 8,
+        "raw_skills": [
+            "python ",
+            "CSS",
+            "Django",
+            "React",
+            "Node.js",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in python , CSS, Django, React, Node.js, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0185",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "Django",
+            "JavaScript",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in React, Django, JavaScript, Git."
+    },
+    {
+        "candidate_id": "CAND-0186",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "AWS",
+            "JavaScript",
+            "Docker",
+            "React",
+            "CSS",
+            "Django",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, JavaScript, Docker, React, CSS, Django, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0187",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "HTML",
+            "Flutter",
+            "Java",
+            "React",
+            "AWS",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Python, HTML, Flutter, Java, React, AWS, Docker."
+    },
+    {
+        "candidate_id": "CAND-0188",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "Node.js",
+            "React",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, React, CSS."
+    },
+    {
+        "candidate_id": "CAND-0189",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "Python",
+            "Java",
+            "AWS",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Python, Java, AWS, HTML."
+    },
+    {
+        "candidate_id": "CAND-0190",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "FastAPI",
+            "Machine Learning",
+            "Java",
+            "Node.js",
+            "React",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Machine Learning, Java, Node.js, React, AWS."
+    },
+    {
+        "candidate_id": "CAND-0191",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "Java",
+            "python ",
+            "Flutter",
+            "FastAPI",
+            "Docker",
+            "CSS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Java, python , Flutter, FastAPI, Docker, CSS, Python."
+    },
+    {
+        "candidate_id": "CAND-0192",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "Git",
+            "Django",
+            "CSS",
+            "SQL",
+            "NodeJS",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Django, CSS, SQL, NodeJS, React."
+    },
+    {
+        "candidate_id": "CAND-0193",
+        "city": "Quetta",
+        "years_exp": 7,
+        "raw_skills": [
+            "JavaScript",
+            "AWS",
+            "NodeJS",
+            "python ",
+            "React",
+            "Machine Learning",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, AWS, NodeJS, python , React, Machine Learning, Django."
+    },
+    {
+        "candidate_id": "CAND-0194",
+        "city": "Lahore",
+        "years_exp": 4,
+        "raw_skills": [
+            "CSS",
+            "python ",
+            "JavaScript",
+            "NodeJS",
+            "Flutter",
+            "Python",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, python , JavaScript, NodeJS, Flutter, Python, AWS."
+    },
+    {
+        "candidate_id": "CAND-0195",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "React",
+            "HTML",
+            "Flutter",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in React, HTML, Flutter, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0196",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "Git",
+            "Node.js",
+            "Java",
+            "NodeJS",
+            "HTML",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Node.js, Java, NodeJS, HTML, AWS."
+    },
+    {
+        "candidate_id": "CAND-0197",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "AWS",
+            "Java",
+            "NodeJS",
+            "Git",
+            "Flutter",
+            "Python",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Java, NodeJS, Git, Flutter, Python, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0198",
+        "city": "Peshawar",
+        "years_exp": 11,
+        "raw_skills": [
+            "Machine Learning",
+            "Git",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Git, CSS."
+    },
+    {
+        "candidate_id": "CAND-0199",
+        "city": "Quetta",
+        "years_exp": 7,
+        "raw_skills": [
+            "CSS",
+            "JavaScript",
+            "NodeJS",
+            "Python",
+            "Node.js",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, JavaScript, NodeJS, Python, Node.js, Java."
+    },
+    {
+        "candidate_id": "CAND-0200",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "Java",
+            "Git",
+            "Django",
+            "python ",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Git, Django, python , JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0201",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Flutter",
+            "Java",
+            "NodeJS",
+            "Git",
+            "React",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Java, NodeJS, Git, React, AWS."
+    },
+    {
+        "candidate_id": "CAND-0202",
+        "city": "Quetta",
+        "years_exp": 8,
+        "raw_skills": [
+            "Node.js",
+            "Java",
+            "HTML",
+            "Machine Learning",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Java, HTML, Machine Learning, python ."
+    },
+    {
+        "candidate_id": "CAND-0203",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "AWS",
+            "Flutter",
+            "Django",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Flutter, Django, Git."
+    },
+    {
+        "candidate_id": "CAND-0204",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "React",
+            "HTML",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in React, HTML, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0205",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "Java",
+            "Node.js",
+            "Docker",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Node.js, Docker, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0206",
+        "city": "Karachi",
+        "years_exp": 7,
+        "raw_skills": [
+            "FastAPI",
+            "Machine Learning",
+            "Git",
+            "Django",
+            "Node.js",
+            "Java",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Machine Learning, Git, Django, Node.js, Java, SQL."
+    },
+    {
+        "candidate_id": "CAND-0207",
+        "city": "Karachi",
+        "years_exp": 4,
+        "raw_skills": [
+            "CSS",
+            "HTML",
+            "Flutter",
+            "Python",
+            "Node.js",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, HTML, Flutter, Python, Node.js, Django."
+    },
+    {
+        "candidate_id": "CAND-0208",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": [
+            "FastAPI",
+            "python ",
+            "Python",
+            "Node.js",
+            "React",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, python , Python, Node.js, React, Django."
+    },
+    {
+        "candidate_id": "CAND-0209",
+        "city": "Peshawar",
+        "years_exp": 12,
+        "raw_skills": [
+            "Flutter",
+            "Docker",
+            "SQL",
+            "CSS",
+            "HTML",
+            "AWS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Docker, SQL, CSS, HTML, AWS, Python."
+    },
+    {
+        "candidate_id": "CAND-0210",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "NodeJS",
+            "Machine Learning",
+            "CSS",
+            "SQL",
+            "HTML",
+            "Java",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Machine Learning, CSS, SQL, HTML, Java, Python."
+    },
+    {
+        "candidate_id": "CAND-0211",
+        "city": "Peshawar",
+        "years_exp": 7,
+        "raw_skills": [
+            "Java",
+            "Node.js",
+            "Python",
+            "JavaScript",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Node.js, Python, JavaScript, AWS."
+    },
+    {
+        "candidate_id": "CAND-0212",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "Flutter",
+            "Node.js",
+            "Django",
+            "FastAPI",
+            "React",
+            "NodeJS",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, Node.js, Django, FastAPI, React, NodeJS, AWS."
+    },
+    {
+        "candidate_id": "CAND-0213",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "Flutter",
+            "Node.js",
+            "FastAPI",
+            "HTML",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in python , Machine Learning, Flutter, Node.js, FastAPI, HTML, Django."
+    },
+    {
+        "candidate_id": "CAND-0214",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "React",
+            "Machine Learning",
+            "python ",
+            "CSS",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in React, Machine Learning, python , CSS, Django."
+    },
+    {
+        "candidate_id": "CAND-0215",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "CSS",
+            "AWS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Docker, React, CSS, AWS, python ."
+    },
+    {
+        "candidate_id": "CAND-0216",
+        "city": "Quetta",
+        "years_exp": 1,
+        "raw_skills": [
+            "Machine Learning",
+            "React",
+            "Flutter",
+            "AWS",
+            "Git",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, React, Flutter, AWS, Git, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0217",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "Flutter",
+            "AWS",
+            "Python",
+            "Node.js",
+            "React",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, AWS, Python, Node.js, React, Java."
+    },
+    {
+        "candidate_id": "CAND-0218",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "NodeJS",
+            "SQL",
+            "Java",
+            "FastAPI",
+            "python ",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, SQL, Java, FastAPI, python , React."
+    },
+    {
+        "candidate_id": "CAND-0219",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "Flutter",
+            "python ",
+            "Machine Learning",
+            "Node.js",
+            "Docker",
+            "CSS",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, python , Machine Learning, Node.js, Docker, CSS, Java."
+    },
+    {
+        "candidate_id": "CAND-0220",
+        "city": "Quetta",
+        "years_exp": 12,
+        "raw_skills": [
+            "Node.js",
+            "Flutter",
+            "Git",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Flutter, Git, AWS."
+    },
+    {
+        "candidate_id": "CAND-0221",
+        "city": "Lahore",
+        "years_exp": 7,
+        "raw_skills": [
+            "FastAPI",
+            "python ",
+            "NodeJS",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, python , NodeJS, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0222",
+        "city": "Lahore",
+        "years_exp": 5,
+        "raw_skills": [
+            "CSS",
+            "FastAPI",
+            "JavaScript",
+            "HTML",
+            "Django",
+            "React",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, FastAPI, JavaScript, HTML, Django, React, SQL."
+    },
+    {
+        "candidate_id": "CAND-0223",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "FastAPI",
+            "Flutter",
+            "Docker",
+            "React",
+            "Django",
+            "NodeJS",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Flutter, Docker, React, Django, NodeJS, HTML."
+    },
+    {
+        "candidate_id": "CAND-0224",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "NodeJS",
+            "React",
+            "Git",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, React, Git, Django."
+    },
+    {
+        "candidate_id": "CAND-0225",
+        "city": "Islamabad",
+        "years_exp": 1,
+        "raw_skills": [
+            "AWS",
+            "JavaScript",
+            "Flutter",
+            "Git",
+            "HTML",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in AWS, JavaScript, Flutter, Git, HTML, python ."
+    },
+    {
+        "candidate_id": "CAND-0226",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "HTML",
+            "FastAPI",
+            "Django",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, FastAPI, Django, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0227",
+        "city": "Islamabad",
+        "years_exp": 0,
+        "raw_skills": [
+            "SQL",
+            "FastAPI",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, FastAPI, Django."
+    },
+    {
+        "candidate_id": "CAND-0228",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "python ",
+            "Docker",
+            "HTML",
+            "Node.js",
+            "JavaScript",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in python , Docker, HTML, Node.js, JavaScript, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0229",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "Python",
+            "Machine Learning",
+            "FastAPI",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Python, Machine Learning, FastAPI, python ."
+    },
+    {
+        "candidate_id": "CAND-0230",
+        "city": "Peshawar",
+        "years_exp": 11,
+        "raw_skills": [
+            "React",
+            "python ",
+            "Flutter",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in React, python , Flutter, Git."
+    },
+    {
+        "candidate_id": "CAND-0231",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "Django",
+            "FastAPI",
+            "CSS",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Django, FastAPI, CSS, Python."
+    },
+    {
+        "candidate_id": "CAND-0232",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "NodeJS",
+            "React",
+            "HTML",
+            "AWS",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, React, HTML, AWS, CSS."
+    },
+    {
+        "candidate_id": "CAND-0233",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "CSS",
+            "SQL",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, SQL, React."
+    },
+    {
+        "candidate_id": "CAND-0234",
+        "city": "Peshawar",
+        "years_exp": 9,
+        "raw_skills": [
+            "Git",
+            "FastAPI",
+            "python ",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Git, FastAPI, python , Django."
+    },
+    {
+        "candidate_id": "CAND-0235",
+        "city": "Quetta",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "SQL",
+            "AWS",
+            "Java",
+            "React",
+            "NodeJS",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Python, SQL, AWS, Java, React, NodeJS, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0236",
+        "city": "Karachi",
+        "years_exp": 8,
+        "raw_skills": [
+            "Git",
+            "Node.js",
+            "Machine Learning",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Node.js, Machine Learning, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0237",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "Java",
+            "Python",
+            "NodeJS",
+            "Git",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Python, NodeJS, Git, SQL."
+    },
+    {
+        "candidate_id": "CAND-0238",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "AWS",
+            "HTML",
+            "Flutter",
+            "Python",
+            "Node.js",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in AWS, HTML, Flutter, Python, Node.js, python ."
+    },
+    {
+        "candidate_id": "CAND-0239",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Machine Learning",
+            "React",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, React, Python."
+    },
+    {
+        "candidate_id": "CAND-0240",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "Node.js",
+            "FastAPI",
+            "AWS",
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, FastAPI, AWS, SQL, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0241",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Java",
+            "FastAPI",
+            "Python",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Java, FastAPI, Python, React."
+    },
+    {
+        "candidate_id": "CAND-0242",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "python ",
+            "Machine Learning",
+            "FastAPI",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in python , Machine Learning, FastAPI, React."
+    },
+    {
+        "candidate_id": "CAND-0243",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "Django",
+            "HTML",
+            "Python",
+            "Docker",
+            "Machine Learning",
+            "JavaScript",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Django, HTML, Python, Docker, Machine Learning, JavaScript, React."
+    },
+    {
+        "candidate_id": "CAND-0244",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "Machine Learning",
+            "HTML",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, HTML, python ."
+    },
+    {
+        "candidate_id": "CAND-0245",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "FastAPI",
+            "Docker",
+            "Node.js",
+            "Java",
+            "SQL",
+            "AWS"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Docker, Node.js, Java, SQL, AWS."
+    },
+    {
+        "candidate_id": "CAND-0246",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "HTML",
+            "Java",
+            "AWS",
+            "NodeJS",
+            "python ",
+            "Git",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Java, AWS, NodeJS, python , Git, CSS."
+    },
+    {
+        "candidate_id": "CAND-0247",
+        "city": "Islamabad",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "python ",
+            "Node.js",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, JavaScript, python , Node.js, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0248",
+        "city": "Karachi",
+        "years_exp": 11,
+        "raw_skills": [
+            "Git",
+            "Node.js",
+            "AWS",
+            "SQL",
+            "Django",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Node.js, AWS, SQL, Django, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0249",
+        "city": "Karachi",
+        "years_exp": 10,
+        "raw_skills": [
+            "Git",
+            "HTML",
+            "Machine Learning",
+            "Docker",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in Git, HTML, Machine Learning, Docker, Python."
+    },
+    {
+        "candidate_id": "CAND-0250",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "AWS",
+            "Node.js",
+            "Python",
+            "Java",
+            "CSS",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, Node.js, Python, Java, CSS, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0251",
+        "city": "Islamabad",
+        "years_exp": 5,
+        "raw_skills": [
+            "Java",
+            "SQL",
+            "Docker",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Java, SQL, Docker, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0252",
+        "city": "Peshawar",
+        "years_exp": 12,
+        "raw_skills": [
+            "python ",
+            "React",
+            "Machine Learning",
+            "SQL",
+            "Node.js",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in python , React, Machine Learning, SQL, Node.js, Docker."
+    },
+    {
+        "candidate_id": "CAND-0253",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "React",
+            "AWS",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in React, AWS, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0254",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "SQL",
+            "JavaScript",
+            "Python",
+            "AWS",
+            "Java"
+        ],
+        "resume_text": "Experienced professional with skills in SQL, JavaScript, Python, AWS, Java."
+    },
+    {
+        "candidate_id": "CAND-0255",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "JavaScript",
+            "HTML",
+            "Docker",
+            "React",
+            "AWS",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, HTML, Docker, React, AWS, SQL."
+    },
+    {
+        "candidate_id": "CAND-0256",
+        "city": "Peshawar",
+        "years_exp": 2,
+        "raw_skills": [
+            "Django",
+            "NodeJS",
+            "python ",
+            "Java",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Django, NodeJS, python , Java, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0257",
+        "city": "Quetta",
+        "years_exp": 8,
+        "raw_skills": [
+            "Java",
+            "Machine Learning",
+            "Django",
+            "Node.js",
+            "AWS",
+            "python "
+        ],
+        "resume_text": "Experienced professional with skills in Java, Machine Learning, Django, Node.js, AWS, python ."
+    },
+    {
+        "candidate_id": "CAND-0258",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "CSS",
+            "Node.js",
+            "AWS",
+            "FastAPI",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Node.js, AWS, FastAPI, Git."
+    },
+    {
+        "candidate_id": "CAND-0259",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "Flutter",
+            "SQL",
+            "python ",
+            "JavaScript",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, SQL, python , JavaScript, Docker."
+    },
+    {
+        "candidate_id": "CAND-0260",
+        "city": "Quetta",
+        "years_exp": 2,
+        "raw_skills": [
+            "Python",
+            "AWS",
+            "HTML",
+            "CSS",
+            "Node.js",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Python, AWS, HTML, CSS, Node.js, SQL."
+    },
+    {
+        "candidate_id": "CAND-0261",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "Java",
+            "Flutter",
+            "React",
+            "NodeJS",
+            "AWS",
+            "Docker",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Flutter, React, NodeJS, AWS, Docker, SQL."
+    },
+    {
+        "candidate_id": "CAND-0262",
+        "city": "Peshawar",
+        "years_exp": 10,
+        "raw_skills": [
+            "Java",
+            "React",
+            "Node.js",
+            "Machine Learning",
+            "python ",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Java, React, Node.js, Machine Learning, python , SQL."
+    },
+    {
+        "candidate_id": "CAND-0263",
+        "city": "Quetta",
+        "years_exp": 2,
+        "raw_skills": [
+            "AWS",
+            "React",
+            "FastAPI",
+            "Git",
+            "Docker",
+            "HTML",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, React, FastAPI, Git, Docker, HTML, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0264",
+        "city": "Quetta",
+        "years_exp": 2,
+        "raw_skills": [
+            "Git",
+            "python ",
+            "Flutter",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Git, python , Flutter, Django."
+    },
+    {
+        "candidate_id": "CAND-0265",
+        "city": "Islamabad",
+        "years_exp": 8,
+        "raw_skills": [
+            "Node.js",
+            "Flutter",
+            "Django",
+            "AWS",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Node.js, Flutter, Django, AWS, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0266",
+        "city": "Islamabad",
+        "years_exp": 2,
+        "raw_skills": [
+            "Java",
+            "HTML",
+            "JavaScript",
+            "Machine Learning",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in Java, HTML, JavaScript, Machine Learning, Django."
+    },
+    {
+        "candidate_id": "CAND-0267",
+        "city": "Lahore",
+        "years_exp": 10,
+        "raw_skills": [
+            "Java",
+            "Node.js",
+            "CSS",
+            "FastAPI",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in Java, Node.js, CSS, FastAPI, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0268",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "Machine Learning",
+            "python ",
+            "Git",
+            "FastAPI",
+            "Python",
+            "Django",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, python , Git, FastAPI, Python, Django, Docker."
+    },
+    {
+        "candidate_id": "CAND-0269",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "Git",
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Python, SQL, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0270",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "Django",
+            "SQL",
+            "Docker",
+            "FastAPI",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Django, SQL, Docker, FastAPI, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0271",
+        "city": "Peshawar",
+        "years_exp": 3,
+        "raw_skills": [
+            "Java",
+            "python ",
+            "Flutter",
+            "SQL",
+            "NodeJS",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Java, python , Flutter, SQL, NodeJS, Git."
+    },
+    {
+        "candidate_id": "CAND-0272",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "React",
+            "Machine Learning",
+            "Git",
+            "AWS",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in React, Machine Learning, Git, AWS, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0273",
+        "city": "Peshawar",
+        "years_exp": 1,
+        "raw_skills": [
+            "AWS",
+            "JavaScript",
+            "Node.js",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, JavaScript, Node.js, Django."
+    },
+    {
+        "candidate_id": "CAND-0274",
+        "city": "Islamabad",
+        "years_exp": 6,
+        "raw_skills": [
+            "FastAPI",
+            "SQL",
+            "Java",
+            "python ",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, SQL, Java, python , Python."
+    },
+    {
+        "candidate_id": "CAND-0275",
+        "city": "Lahore",
+        "years_exp": 12,
+        "raw_skills": [
+            "Git",
+            "SQL",
+            "Flutter",
+            "Java",
+            "Node.js",
+            "CSS",
+            "Docker"
+        ],
+        "resume_text": "Experienced professional with skills in Git, SQL, Flutter, Java, Node.js, CSS, Docker."
+    },
+    {
+        "candidate_id": "CAND-0276",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Django",
+            "FastAPI",
+            "SQL",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Django, FastAPI, SQL, React."
+    },
+    {
+        "candidate_id": "CAND-0277",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "Docker",
+            "FastAPI",
+            "JavaScript"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, FastAPI, JavaScript."
+    },
+    {
+        "candidate_id": "CAND-0278",
+        "city": "Peshawar",
+        "years_exp": 4,
+        "raw_skills": [
+            "python ",
+            "Flutter",
+            "React",
+            "SQL",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in python , Flutter, React, SQL, CSS."
+    },
+    {
+        "candidate_id": "CAND-0279",
+        "city": "Peshawar",
+        "years_exp": 5,
+        "raw_skills": [
+            "Python",
+            "JavaScript",
+            "NodeJS",
+            "Java",
+            "React",
+            "AWS",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in Python, JavaScript, NodeJS, Java, React, AWS, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0280",
+        "city": "Quetta",
+        "years_exp": 3,
+        "raw_skills": [
+            "Docker",
+            "python ",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, python , CSS."
+    },
+    {
+        "candidate_id": "CAND-0281",
+        "city": "Quetta",
+        "years_exp": 4,
+        "raw_skills": [
+            "CSS",
+            "Java",
+            "NodeJS",
+            "HTML",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, Java, NodeJS, HTML, SQL."
+    },
+    {
+        "candidate_id": "CAND-0282",
+        "city": "Islamabad",
+        "years_exp": 12,
+        "raw_skills": [
+            "JavaScript",
+            "React",
+            "python ",
+            "NodeJS",
+            "Node.js",
+            "Docker",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in JavaScript, React, python , NodeJS, Node.js, Docker, HTML."
+    },
+    {
+        "candidate_id": "CAND-0283",
+        "city": "Karachi",
+        "years_exp": 0,
+        "raw_skills": [
+            "NodeJS",
+            "Docker",
+            "HTML",
+            "Python"
+        ],
+        "resume_text": "Experienced professional with skills in NodeJS, Docker, HTML, Python."
+    },
+    {
+        "candidate_id": "CAND-0284",
+        "city": "Lahore",
+        "years_exp": 9,
+        "raw_skills": [
+            "Machine Learning",
+            "Django",
+            "HTML",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Django, HTML, SQL."
+    },
+    {
+        "candidate_id": "CAND-0285",
+        "city": "Quetta",
+        "years_exp": 11,
+        "raw_skills": [
+            "React",
+            "Machine Learning",
+            "FastAPI",
+            "CSS",
+            "Node.js",
+            "Java",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in React, Machine Learning, FastAPI, CSS, Node.js, Java, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0286",
+        "city": "Peshawar",
+        "years_exp": 0,
+        "raw_skills": [
+            "Machine Learning",
+            "Django",
+            "AWS",
+            "CSS",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Django, AWS, CSS, React."
+    },
+    {
+        "candidate_id": "CAND-0287",
+        "city": "Karachi",
+        "years_exp": 9,
+        "raw_skills": [
+            "Machine Learning",
+            "JavaScript",
+            "NodeJS",
+            "CSS",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, JavaScript, NodeJS, CSS, React."
+    },
+    {
+        "candidate_id": "CAND-0288",
+        "city": "Lahore",
+        "years_exp": 8,
+        "raw_skills": [
+            "HTML",
+            "SQL",
+            "AWS",
+            "Python",
+            "CSS",
+            "Django"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, SQL, AWS, Python, CSS, Django."
+    },
+    {
+        "candidate_id": "CAND-0289",
+        "city": "Karachi",
+        "years_exp": 3,
+        "raw_skills": [
+            "Docker",
+            "React",
+            "Git",
+            "Machine Learning",
+            "JavaScript",
+            "Python",
+            "CSS"
+        ],
+        "resume_text": "Experienced professional with skills in Docker, React, Git, Machine Learning, JavaScript, Python, CSS."
+    },
+    {
+        "candidate_id": "CAND-0290",
+        "city": "Lahore",
+        "years_exp": 6,
+        "raw_skills": [
+            "FastAPI",
+            "Machine Learning",
+            "NodeJS"
+        ],
+        "resume_text": "Experienced professional with skills in FastAPI, Machine Learning, NodeJS."
+    },
+    {
+        "candidate_id": "CAND-0291",
+        "city": "Karachi",
+        "years_exp": 11,
+        "raw_skills": [
+            "Git",
+            "Django",
+            "Flutter",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in Git, Django, Flutter, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0292",
+        "city": "Peshawar",
+        "years_exp": 8,
+        "raw_skills": [
+            "Flutter",
+            "NodeJS",
+            "HTML",
+            "Node.js"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, NodeJS, HTML, Node.js."
+    },
+    {
+        "candidate_id": "CAND-0293",
+        "city": "Islamabad",
+        "years_exp": 10,
+        "raw_skills": [
+            "Machine Learning",
+            "Node.js",
+            "SQL",
+            "HTML",
+            "Django",
+            "Git"
+        ],
+        "resume_text": "Experienced professional with skills in Machine Learning, Node.js, SQL, HTML, Django, Git."
+    },
+    {
+        "candidate_id": "CAND-0294",
+        "city": "Islamabad",
+        "years_exp": 3,
+        "raw_skills": [
+            "Django",
+            "NodeJS",
+            "JavaScript",
+            "React",
+            "HTML"
+        ],
+        "resume_text": "Experienced professional with skills in Django, NodeJS, JavaScript, React, HTML."
+    },
+    {
+        "candidate_id": "CAND-0295",
+        "city": "Islamabad",
+        "years_exp": 7,
+        "raw_skills": [
+            "CSS",
+            "NodeJS",
+            "AWS",
+            "FastAPI",
+            "SQL"
+        ],
+        "resume_text": "Experienced professional with skills in CSS, NodeJS, AWS, FastAPI, SQL."
+    },
+    {
+        "candidate_id": "CAND-0296",
+        "city": "Quetta",
+        "years_exp": 6,
+        "raw_skills": [
+            "HTML",
+            "CSS",
+            "python ",
+            "Django",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, CSS, python , Django, Machine Learning."
+    },
+    {
+        "candidate_id": "CAND-0297",
+        "city": "Karachi",
+        "years_exp": 5,
+        "raw_skills": [
+            "AWS",
+            "React",
+            "Django",
+            "Python",
+            "FastAPI",
+            "Flutter"
+        ],
+        "resume_text": "Experienced professional with skills in AWS, React, Django, Python, FastAPI, Flutter."
+    },
+    {
+        "candidate_id": "CAND-0298",
+        "city": "Quetta",
+        "years_exp": 11,
+        "raw_skills": [
+            "HTML",
+            "Django",
+            "JavaScript",
+            "FastAPI",
+            "Flutter",
+            "React"
+        ],
+        "resume_text": "Experienced professional with skills in HTML, Django, JavaScript, FastAPI, Flutter, React."
+    },
+    {
+        "candidate_id": "CAND-0299",
+        "city": "Lahore",
+        "years_exp": 3,
+        "raw_skills": [
+            "React",
+            "JavaScript",
+            "CSS",
+            "AWS",
+            "FastAPI"
+        ],
+        "resume_text": "Experienced professional with skills in React, JavaScript, CSS, AWS, FastAPI."
+    },
+    {
+        "candidate_id": "CAND-0300",
+        "city": "Lahore",
+        "years_exp": 0,
+        "raw_skills": [
+            "Flutter",
+            "SQL",
+            "Machine Learning"
+        ],
+        "resume_text": "Experienced professional with skills in Flutter, SQL, Machine Learning."
+    }
+]
