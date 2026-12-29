@@ -1,0 +1,3362 @@
+[
+  {
+    "pair_id": "GE-001",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-001-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-002",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-002-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-003",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-003-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-004",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-004-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-005",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-005-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-006",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-006-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-007",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-007-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-008",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-008-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, PyTorch, scikit-learn, Pandas. Completed practical AI/ML projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-009",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-009-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-010",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-010-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-011",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-011-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-012",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-012-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-013",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-013-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-014",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-014-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-015",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-015-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-016",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-016-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, TensorFlow, Pandas, NumPy. Completed related projects and practical work using technologies relevant to AI/ML. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-017",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-017-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-018",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-018-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-019",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-019-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-020",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-020-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-021",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-021-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-022",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-022-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-023",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-023-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Matplotlib. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-024",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-024-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-025",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-025-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-026",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-026-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-027",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-027-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-028",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-028-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-029",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-029-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-030",
+    "role_family": "AI/ML",
+    "job": {
+      "title": "Junior Machine Learning Engineer",
+      "required_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "Pandas"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-030-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-031",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-031-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-032",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-032-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-033",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-033-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-034",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-034-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-035",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-035-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-036",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-036-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-037",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-037-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-038",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-038-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, FastAPI, SQL, Pytest. Completed practical Backend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-039",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-039-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-040",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-040-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-041",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-041-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-042",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-042-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-043",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-043-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-044",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-044-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-045",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-045-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-046",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-046-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Django",
+        "SQL",
+        "Git"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Django, SQL, Git. Completed related projects and practical work using technologies relevant to Backend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-047",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-047-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-048",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-048-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-049",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-049-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-050",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-050-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-051",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-051-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-052",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-052-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-053",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-053-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, Pandas, NumPy, Jupyter. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-054",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-054-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-055",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-055-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-056",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-056-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-057",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-057-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-058",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-058-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-059",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-059-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-060",
+    "role_family": "Backend",
+    "job": {
+      "title": "Junior Python Backend Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Pytest"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-060-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-061",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-061-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-062",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-062-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-063",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-063-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-064",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-064-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-065",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-065-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-066",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-066-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-067",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-067-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-068",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-068-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, React, HTML, CSS. Completed practical Frontend projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-069",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-069-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-070",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-070-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-071",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-071-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-072",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-072-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-073",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-073-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-074",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-074-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-075",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-075-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-076",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-076-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "JavaScript",
+        "Vue.js",
+        "HTML",
+        "CSS"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include JavaScript, Vue.js, HTML, CSS. Completed related projects and practical work using technologies relevant to Frontend. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-077",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-077-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-078",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-078-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-079",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-079-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-080",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-080-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-081",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-081-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-082",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-082-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-083",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-083-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "UI Design"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include HTML, CSS, Figma, UI Design. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-084",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-084-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-085",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-085-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-086",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-086-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-087",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-087-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-088",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-088-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-089",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-089-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-090",
+    "role_family": "Frontend",
+    "job": {
+      "title": "Junior Frontend Developer",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-090-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "Docker"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, Oracle, Docker. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-091",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-091-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-092",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-092-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-093",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-093-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-094",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-094-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-095",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-095-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-096",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-096-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-097",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-097-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-098",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-098-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, Pandas, Power BI. Completed practical Data projects using the required technology stack. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 3,
+    "hard_negative": false,
+    "label_reason": "All core skills represented with relevant project evidence."
+  },
+  {
+    "pair_id": "GE-099",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-099-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-100",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-100-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-101",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-101-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-102",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-102-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-103",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-103-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-104",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-104-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-105",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-105-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-106",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-106-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Python",
+        "SQL",
+        "NumPy",
+        "Excel"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Python, SQL, NumPy, Excel. Completed related projects and practical work using technologies relevant to Data. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 2,
+    "hard_negative": false,
+    "label_reason": "Strong related technical skills with a limited gap."
+  },
+  {
+    "pair_id": "GE-107",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-107-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-108",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-108-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-109",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-109-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-110",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-110-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-111",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-111-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-112",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-112-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-113",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-113-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Reporting"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Excel, PowerPoint, Statistics, Reporting. Completed academic projects involving related technical and analytical skills."
+    },
+    "relevance_score": 1,
+    "hard_negative": false,
+    "label_reason": "Adjacent skills but missing the main required combination."
+  },
+  {
+    "pair_id": "GE-114",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-114-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-115",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-115-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-116",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-116-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-117",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-117-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-118",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-118-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-119",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-119-C",
+      "experience_level": "fresh_graduate",
+      "resume_length": "short",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Recent graduate with academic coursework and personal projects. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  },
+  {
+    "pair_id": "GE-120",
+    "role_family": "Data",
+    "job": {
+      "title": "Junior Data Analyst",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI"
+      ]
+    },
+    "resume": {
+      "candidate_id": "GE-120-C",
+      "experience_level": "experienced",
+      "resume_length": "long",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Hibernate"
+      ],
+      "resume_text": "Experienced professional with relevant technical work and practical responsibilities. Technical skills include Java, Spring Boot, React, Hibernate. Worked on projects using a different technical stack despite having a similar engineering title. Additional experience includes problem solving, documentation, teamwork, debugging, learning new technologies, and completing assigned project tasks. Maintained project documentation and collaborated with team members to complete technical objectives."
+    },
+    "relevance_score": 0,
+    "hard_negative": true,
+    "label_reason": "Similar engineering context but incompatible core stack."
+  }
+]
